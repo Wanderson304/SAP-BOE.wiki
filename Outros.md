@@ -1,4 +1,4 @@
 **Outros**
 
-ca-scud@gotmail.com <br>
+ca-scudO@hotmail.com <br>
 rdfe@123LL
